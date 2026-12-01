@@ -1,1 +1,43 @@
-<p>users-data works!</p>
+<div class="container-fluid py-4">
+     <div class="row border-bottom mb-2 pb-2 align-items-center">
+          <div class="col-6">
+               <h5 class="fw-bold mb-0">Users List</h5>
+          </div>
+
+          <div class="col-6 text-end">
+               <button class="btn btn-primary btn-sm">Add User</button>
+          </div>
+     </div>
+     <div class="row">
+          <div class="col-12 col-md-12">
+               <div class="table-responsive">
+                    @if (users.length) {
+                    <table class="table">
+                         <thead>
+                              <tr>
+                                   <th>ID</th>
+                                   <th>Name</th>
+                                   <th>Email</th>
+                                   <th>home</th>
+                                   <th>Pincode</th>
+                              </tr>
+                         </thead>
+                         @for (user of users; track user.id) {
+                         <tbody>
+                              <tr>
+                                   <td> {{user.id}} </td>
+                                   <td> {{user.name}} </td>
+                                   <td> {{user.email}} </td>
+                                   <td> {{user.address.home}} </td>
+                                   <td> {{user.address.pin}} </td>
+                              </tr>
+                         </tbody>
+                         }
+                    </table>
+                    }@else {
+                    <p>No Users Found</p>
+                    }
+               </div>
+          </div>
+     </div>
+</div>
