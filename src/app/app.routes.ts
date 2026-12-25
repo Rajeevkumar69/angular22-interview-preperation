@@ -18,6 +18,10 @@ export const routes: Routes = [
           loadComponent: () => import('./components/users-api-data/users-api-data').then((c) => c.UsersApiData)
      },
      {
+          path: 'toogle-data',
+          loadComponent: () => import('./components/toogle-data/toogle-data').then((c) => c.ToogleData)
+     },
+     {
           path: '**',
           loadComponent: () => import('./components/error-page/error-page').then((c) => c.ErrorPage)
      }
