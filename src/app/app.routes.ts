@@ -14,6 +14,10 @@ export const routes: Routes = [
           loadComponent: () => import('./components/dynamic-input/dynamic-input').then((c) => c.DynamicInput)
      },
      {
+          path: 'dynamic-users',
+          loadComponent: () => import('./components/users-api-data/users-api-data').then((c) => c.UsersApiData)
+     },
+     {
           path: '**',
           loadComponent: () => import('./components/error-page/error-page').then((c) => c.ErrorPage)
      }
