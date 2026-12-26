@@ -1,9 +1,9 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { ApiService } from '../../shared/services/api.service';
 import { CommonModule } from '@angular/common';
-
+import { TextColorDirective } from '../../shared/directives/text-color.directive';
 @Component({
-    imports: [CommonModule],
+    imports: [CommonModule, TextColorDirective],
     selector: 'app-users-api-data',
     styleUrl: './users-api-data.scss',
     templateUrl: './users-api-data.html',
