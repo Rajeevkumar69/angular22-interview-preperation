@@ -1,17 +1,17 @@
-import { Directive, ElementRef, HostListener, inject } from '@angular/core';
+import { Directive, ElementRef, HostListener, inject } from "@angular/core";
 
 @Directive({
     selector: '[toogleColor]',
 })
-export class TextColorDirective {
 
+export class TextColorDirective {
     private el = inject(ElementRef);
 
-    @HostListener('mouseenter') onMouseEnter() {
-        this.el.nativeElement.style.color = 'red';
+    @HostListener('mouseenter') OnMouseEnter() {
+        this.el.nativeElement.style.color = "red"
     }
 
     @HostListener('mouseleave') onMouseLeave() {
-        this.el.nativeElement.style.color = '';
+        this.el.nativeElement.style.color = ""
     }
 }
