@@ -1,0 +1,118 @@
+<div class="container-fluid">
+     <div class="row py-3">
+          <div class="col-12">
+               <h3 class="fw-semibold mb-1">User Details</h3>
+          </div>
+     </div>
+
+     <div class="row pt-1">
+          <div class="col-12">
+               <div class="card border-0 shadow-sm">
+                    <div class="card-body p-2">
+                         <div class="d-flex align-items-center gap-3 mb-4">
+                              <div class="rounded-circle bg-primary-subtle text-primary d-flex align-items-center justify-content-center fw-bold fs-3"
+                                   style="width: 65px; height: 65px;">
+                                   {{ userDetailsData()?.name?.charAt(0) }}
+                              </div>
+
+                              <div>
+                                   <h4 class="fw-semibold mb-1">
+                                        {{ userDetailsData()?.name }}
+                                   </h4>
+                                   <span class="text-muted">
+                                        @{{ userDetailsData()?.username }}
+                                   </span>
+                              </div>
+
+                              <div class="ms-auto">
+                                   <span class="badge bg-success-subtle text-success px-3 py-2">
+                                        Active
+                                   </span>
+                              </div>
+                         </div>
+                         <hr>
+                         <div class="row g-4">
+
+                              <div class="col-12">
+                                   <h6 class="fw-semibold mb-3">Personal Information</h6>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Full Name</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.name }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Username</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.username }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Email Address</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.email }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Phone Number</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.phone }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Website</label>
+                                   <a [href]="'https://' + userDetailsData()?.website" target="_blank"
+                                        class="text-decoration-none fw-medium">
+                                        {{ userDetailsData()?.website }}
+                                   </a>
+                              </div>
+
+                              <div class="col-12">
+                                   <hr>
+                                   <h6 class="fw-semibold mb-3">Address Information</h6>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Street</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.address?.street }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Suite</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.address?.suite }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">City</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.address?.city }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Zip Code</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.address?.zipcode }}</p>
+                              </div>
+
+                              <div class="col-12">
+                                   <hr>
+                                   <h6 class="fw-semibold mb-3">Company Information</h6>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Company Name</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.company?.name }}</p>
+                              </div>
+
+                              <div class="col-12 col-md-6">
+                                   <label class="text-muted small mb-1">Business Strategy</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.company?.bs }}</p>
+                              </div>
+
+                              <div class="col-12">
+                                   <label class="text-muted small mb-1">Company Catchphrase</label>
+                                   <p class="fw-medium mb-0">{{ userDetailsData()?.company?.catchPhrase }}</p>
+                              </div>
+
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </div>
+</div>
